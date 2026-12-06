@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Propuesta Kairus Fit</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0b;--card:#141416;--card2:#1b1b1e;--line:#2a2a2e;--ink:#f4f4f5;--mute:#a1a1aa;--or:#ff6a00;--gold:#f5b301;--ok:#4ade80;--bad:#f87171}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--or)}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.02;letter-spacing:-.035em;font-weight:900;margin:14px 0 18px}
+h2{font-size:clamp(28px,4vw,42px);line-height:1.08;letter-spacing:-.03em;font-weight:900;margin:10px 0 14px}
+h3{font-size:18px;font-weight:800;letter-spacing:-.01em}
+p.lead{font-size:18px;color:var(--mute);max-width:680px}
+.grad{background:linear-gradient(90deg,var(--or),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{padding:64px 0 72px;border:0;background:radial-gradient(80% 60% at 85% 0%,rgba(255,106,0,.22),transparent 60%)}
+.tag{display:inline-flex;gap:8px;align-items:center;background:var(--card2);border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;color:var(--mute)}
+.tag b{color:var(--ink)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.kpi .n{font-size:34px;font-weight:900;letter-spacing:-.03em}
+.kpi .l{font-size:13px;color:var(--mute);margin-top:2px}
+.big{margin-top:28px;background:linear-gradient(135deg,#1f1206,#141416 60%);border:1px solid #4a2a0d;border-radius:22px;padding:28px 30px;display:flex;gap:24px;align-items:center}
+.big .x{font-size:64px;font-weight:900;letter-spacing:-.05em;line-height:1;flex:none}
+.big p{font-size:18px;font-weight:600}
+.big p span{display:block;font-size:14px;color:var(--mute);font-weight:500;margin-top:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;margin-top:32px}
+.shot{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000}
+.shot img{display:block;width:100%}
+.shot.tall{max-height:560px}
+.shot.tall img{object-fit:cover;object-position:top}
+.cap{font-size:12px;color:var(--mute);margin-top:8px}
+.list{display:grid;gap:10px}
+.row{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.row .ic{flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-weight:900;font-size:14px}
+.ic.ok{background:rgba(74,222,128,.14);color:var(--ok)}
+.ic.fix{background:rgba(255,106,0,.16);color:var(--or)}
+.row b{display:block;font-size:15px}
+.row span{font-size:14px;color:var(--mute)}
+.bio{margin-top:20px;background:var(--card2);border:1px dashed #4a2a0d;border-radius:16px;padding:18px 20px;font-size:15px;white-space:pre-line}
+.bio .t{font-size:12px;font-weight:800;color:var(--or);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px;white-space:normal}
+.hl{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px}
+.hl div{text-align:center;font-size:12px;color:var(--mute);width:66px}
+.hl i{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 6px;border-radius:50%;background:#000;border:2px solid var(--or);font-style:normal;font-size:22px}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin-top:32px}
+.bar{display:grid;grid-template-columns:230px 1fr 48px;gap:14px;align-items:center;padding:7px 0;font-size:14px}
+.bar .bl{color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .trk{height:14px;background:var(--card2);border-radius:99px;overflow:hidden}
+.bar .fil{height:100%;border-radius:99px;background:#3f3f46}
+.bar.s .fil{background:linear-gradient(90deg,var(--or),var(--gold))}
+.bar.s .bl{color:var(--ink);font-weight:600}
+.bar .v{font-weight:800;text-align:right}
+.legend{display:flex;gap:20px;margin-top:16px;font-size:13px;color:var(--mute);flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px}
+.avg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.avg div{background:var(--card2);border-radius:14px;padding:16px}
+.avg b{font-size:28px;font-weight:900;letter-spacing:-.02em;display:block}
+.avg span{font-size:13px;color:var(--mute)}
+.note{font-size:12px;color:var(--mute);margin-top:14px}
+.ref{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:32px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.vs div{border-radius:16px;padding:18px;border:1px solid var(--line);background:var(--card)}
+.vs div.w{border-color:#4a2a0d;background:linear-gradient(135deg,#1f1206,#141416)}
+.vs b{font-size:36px;font-weight:900;letter-spacing:-.03em;display:block}
+.vs span{font-size:13px;color:var(--mute)}
+.copy h3{margin:18px 0 8px;font-size:15px}
+.copy li{list-style:none;padding:6px 0 6px 22px;position:relative;font-size:15px;color:#d4d4d8}
+.copy li:before{content:'';position:absolute;left:0;top:14px;width:10px;height:3px;border-radius:2px;background:var(--or)}
+.copy li.no:before{background:#52525b}
+.locked{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.lk{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card);min-height:190px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end}
+.lk .blur{position:absolute;inset:0;background:repeating-linear-gradient(45deg,#1b1b1e 0 14px,#17171a 14px 28px);filter:blur(1px)}
+.lk .blur:after{content:'';position:absolute;inset:16px 16px 110px;border-radius:12px;background:linear-gradient(135deg,#2a2a2e,#1f1f22);filter:blur(6px)}
+.lk *{position:relative}
+.lk .lock{position:absolute;top:16px;right:16px;width:34px;height:34px;border-radius:10px;background:#000;border:1px solid var(--line);display:grid;place-items:center}
+.lk b{font-size:15px}
+.lk span{font-size:13px;color:var(--mute);display:block;margin-top:4px}
+.lk em{font-style:normal;font-size:12px;color:var(--gold);font-weight:700;margin-top:8px;display:block}
+.fun{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column}
+.f .pct{font-size:13px;font-weight:800;color:var(--bg);background:var(--or);display:inline-block;padding:4px 10px;border-radius:99px;align-self:flex-start}
+.f.m .pct{background:var(--gold)}
+.f.b .pct{background:var(--ink)}
+.f h3{margin:14px 0 4px;font-size:22px}
+.f .why{font-size:14px;color:var(--mute);margin-bottom:12px}
+.f li{list-style:none;font-size:14px;padding:9px 0;border-top:1px solid var(--line)}
+.f li b{display:block;font-size:14px}
+.f li span{color:var(--mute);font-size:13px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:20px}
+.d{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;font-size:12.5px;min-height:110px}
+.d b{display:block;font-size:11px;letter-spacing:.1em;color:var(--mute);margin-bottom:8px}
+.d i{font-style:normal;display:inline-block;font-size:10px;font-weight:800;padding:2px 7px;border-radius:99px;margin-bottom:6px;color:#000}
+.t1{background:var(--or)}.t2{background:var(--gold)}.t3{background:var(--ink)}
+.lab{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:32px}
+.lab .hd{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;border-bottom:1px solid var(--line);background:var(--card2);gap:12px;flex-wrap:wrap}
+.lab .hd b{font-size:15px}
+.st{font-size:12px;font-weight:800;padding:5px 12px;border-radius:99px;background:rgba(245,179,1,.14);color:var(--gold)}
+.lab .bd{display:grid;grid-template-columns:repeat(3,1fr)}
+.lab .c{padding:22px 24px;border-right:1px solid var(--line)}
+.lab .c:last-child{border-right:0}
+.lab .c .k{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--or);text-transform:uppercase;margin-bottom:8px}
+.lab .c p{font-size:15px}
+.lab .c p+p{margin-top:8px;color:var(--mute);font-size:14px}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 24px 24px}
+.ab div{background:var(--card2);border-radius:14px;padding:16px;font-size:14px}
+.ab b{display:block;font-size:13px;color:var(--or);margin-bottom:4px}
+.rule{margin:0 24px 24px;padding:16px 18px;border-radius:14px;border:1px dashed #4a2a0d;font-size:14px}
+.rule b{color:var(--gold)}
+.ar{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px}
+.ar>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.ar .num{font-size:12px;font-weight:900;color:var(--or)}
+.ar h3{margin:8px 0 6px}
+.ar p{font-size:14px;color:var(--mute)}
+.you{margin-top:16px;background:linear-gradient(135deg,#1f1206,#141416 60%);border:1px solid #4a2a0d;border-radius:18px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.you b{font-size:20px}
+.you span{color:var(--mute);font-size:14px;display:block}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.pl.main{border-color:var(--or);background:linear-gradient(180deg,#1f1206,#141416 45%)}
+.pl .badge{font-size:11px;font-weight:800;color:#000;background:var(--or);padding:4px 10px;border-radius:99px;display:inline-block;margin-bottom:10px}
+.pl h3{font-size:22px}
+.pl .sub{font-size:14px;color:var(--mute);margin:4px 0 14px}
+.pl li{list-style:none;font-size:14px;padding:8px 0;border-top:1px solid var(--line)}
+.plans.two-p{grid-template-columns:1fr 1fr}
+.price{margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--card2)}
+.price b{display:block;font-size:16px}
+.price span{font-size:13px;color:var(--mute)}
+.cta{text-align:center;padding:84px 0 96px;background:radial-gradient(60% 70% at 50% 100%,rgba(255,106,0,.2),transparent 70%)}
+.cta p.lead{margin:0 auto}
+.btn{display:inline-block;margin-top:26px;background:linear-gradient(90deg,var(--or),var(--gold));color:#000;font-weight:900;padding:16px 30px;border-radius:999px;text-decoration:none;font-size:16px}
+footer{text-align:center;font-size:12px;color:#71717a;padding:0 0 40px}
+.piece{margin-top:44px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
+.ph{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.ph h3{font-size:22px}
+.ph p{font-size:14px;color:var(--mute);margin-top:4px;max-width:560px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font-size:12px;font-weight:700;padding:6px 12px;border-radius:99px;background:var(--card2);border:1px solid var(--line);color:#d4d4d8}
+.chip.o{background:var(--or);color:#000;border-color:var(--or)}
+.chip.g{background:var(--gold);color:#000;border-color:var(--gold)}
+.chip.w{background:var(--ink);color:#000;border-color:var(--ink)}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);gap:12px;overflow-x:auto;padding-bottom:6px}
+.fr{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000;border:1px solid var(--line)}
+.fr.sq{aspect-ratio:4/5}
+.fr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fr .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 38%,rgba(0,0,0,0) 55%,rgba(0,0,0,.85) 100%)}
+.fr .top{position:absolute;left:10px;right:40px;top:12px;font-family:Anton,Impact,sans-serif;text-transform:uppercase;color:#fff;font-size:21px;line-height:1.02;letter-spacing:.01em;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.fr .top em{font-style:normal;color:var(--or)}
+.fr .bot{position:absolute;left:10px;right:10px;bottom:12px;color:#fff;font-size:12px;font-weight:700;line-height:1.3}
+.fr .bot.fin{font-family:Anton,Impact,sans-serif;font-size:18px;font-weight:400;text-transform:uppercase;line-height:1.05}
+.fr .bot.fin em{font-style:normal;color:var(--gold)}
+.fr .n{position:absolute;top:8px;right:8px;font-size:10px;font-weight:800;background:rgba(0,0,0,.6);color:#fff;padding:3px 7px;border-radius:99px}
+.fr .band{position:absolute;left:0;right:0;bottom:0;height:24%;background:linear-gradient(180deg,rgba(10,10,11,0),#0a0a0b 45%)}
+.poll{position:absolute;left:12%;right:12%;top:46%;background:#fff;border-radius:14px;padding:10px;color:#000;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.poll b{display:block;font-size:12px;margin-bottom:8px}
+.poll span{display:block;font-size:12px;font-weight:800;border:1px solid #e4e4e7;border-radius:10px;padding:6px;margin-top:5px}
+.stk{position:absolute;left:14%;right:14%;top:56%;background:var(--or);color:#000;border-radius:12px;padding:9px;text-align:center;font-size:12px;font-weight:900;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.meta{display:grid;grid-template-columns:1.4fr 1fr;gap:12px;margin-top:16px}
+.meta div{background:var(--card2);border-radius:14px;padding:14px 16px;font-size:13.5px;color:#d4d4d8;white-space:pre-line}
+.meta b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin-bottom:6px;white-space:normal}
+.flow{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
+.wa{background:#0b141a;border:1px solid var(--line);border-radius:24px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.wa .hdw{display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:1px solid #1f2c34;font-size:14px;font-weight:700}
+.wa .hdw i{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--or),var(--gold));display:grid;place-items:center;font-style:normal;color:#000;font-weight:900;font-size:14px}
+.wa .hdw span{display:block;font-size:11px;color:#8696a0;font-weight:500}
+.msg{max-width:84%;padding:9px 12px;border-radius:12px;font-size:13.5px;line-height:1.4}
+.msg.in{background:#202c33;align-self:flex-start;border-top-left-radius:4px}
+.msg.out{background:#005c4b;align-self:flex-end;border-top-right-radius:4px}
+.msg small{display:block;text-align:right;font-size:10px;color:#8696a0;margin-top:3px}
+.msg img{display:block;width:100%;max-width:240px;border-radius:8px;margin-bottom:6px;aspect-ratio:4/5;object-fit:cover}
+.rep{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px}
+.rep .rh{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.rep .rh b{font-size:16px}
+.rgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rgrid div{background:var(--card2);border-radius:12px;padding:12px 14px}
+.rgrid span{font-size:12px;color:var(--mute);display:block}
+.rgrid b{font-size:22px;font-weight:900;color:#52525b}
+.rnext{margin-top:12px;border:1px dashed #4a2a0d;border-radius:12px;padding:12px 14px;font-size:13.5px}
+.rnext b{color:var(--gold)}
+@media (max-width:860px){.meta,.flow{grid-template-columns:1fr}.strip{grid-auto-columns:150px}}
+@media (max-width:860px){
+.kpis{grid-template-columns:1fr 1fr}.two,.ref{grid-template-columns:1fr}.locked{grid-template-columns:1fr 1fr}.fun,.plans,.plans.two-p{grid-template-columns:1fr}.ar{grid-template-columns:1fr 1fr}.lab .bd{grid-template-columns:1fr}.lab .c{border-right:0;border-bottom:1px solid var(--line)}.week{grid-template-columns:repeat(2,1fr)}.bar{grid-template-columns:120px 1fr 40px}.avg{grid-template-columns:1fr}.big{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:520px){.wrap{padding:0 16px}.ar,.locked{grid-template-columns:1fr}.ab{grid-template-columns:1fr}section{padding:56px 0}}
+.rplay{display:grid;grid-template-columns:260px 1fr;gap:24px;align-items:center;margin-bottom:22px}.rplay video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#000;border:1px solid var(--line)}.rplay p{font-size:15px;color:#d4d4d8}.pdfnote{font-size:12px!important;color:var(--mute)!important;margin-top:6px}@media (max-width:860px){.rplay{grid-template-columns:1fr}.rplay video{max-width:300px}}
+.sub3{margin-top:40px}
+.hownote{margin-top:14px;font-size:14px;color:var(--mute)}
+.how .num{font-size:12px;font-weight:900;color:var(--or)}
+.how .tm{display:inline-block;margin-top:10px;font-size:12px;font-weight:800;color:var(--gold)}
+.week.seq{grid-template-columns:repeat(4,1fr);gap:12px}
+.week.seq .d{min-height:0;padding:16px;font-size:13px;display:flex;flex-direction:column}
+.week.seq .d .tp{font-size:14px;font-weight:700;margin:0 0 6px}
+.week.seq .d p{margin:8px 0 0;font-size:12.5px;line-height:1.45;color:var(--mute)}
+.week.seq .d p b{display:inline;font-size:inherit;letter-spacing:0;margin:0;color:#e4e4e7}
+.week.seq .d .feed{color:#e4e4e7}
+.week.seq .d a.see{margin-top:auto;padding-top:12px;font-size:12px;font-weight:800;color:var(--or);text-decoration:none}
+.evid{margin-top:12px;font-size:13px!important;color:var(--mute)!important}
+[id^=muestra]{scroll-margin-top:24px}
+@media (max-width:1000px){.week.seq{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.week.seq{grid-template-columns:1fr}}
+.rf-title{margin-top:44px}
+.rf-note{font-size:13px;color:var(--mute);margin-top:8px;max-width:760px}
+.rf-list{display:grid;gap:22px;margin-top:20px}
+.rf{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;min-width:0}
+.rf-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.rf-head h3{font-size:22px;color:var(--or);overflow-wrap:anywhere}
+.rf-chips{display:flex;gap:8px;flex-wrap:wrap}
+.rf-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:26px}
+.rf-top .shot.tall{max-height:520px}
+.rf-sum{font-size:15px;color:#d4d4d8}
+.rf-reels{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:14px;margin-top:22px;align-items:start}
+.rf-reel{background:var(--card2);border:1px solid var(--line);border-radius:18px;padding:16px;min-width:0}
+.rf-rh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.rf-rh b{font-size:24px;font-weight:900;letter-spacing:-.02em}
+.rf-rh span{font-size:12.5px;color:var(--mute)}
+.rf-hook{font-size:14px;color:#d4d4d8;margin:10px 0}
+.rf-reel .rf-chips{margin-bottom:12px}
+.rf-frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.rf-frames img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:#000}
+.rf-one{display:flex;align-items:center}
+.rf-apply{margin-top:22px;border:1px dashed #4a2a0d;border-radius:14px;padding:16px 18px;background:linear-gradient(135deg,#1f1206,#141416 60%)}
+.rf-apply b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.rf-apply p{font-size:15px}
+.rlab{margin-top:44px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;min-width:0}
+.rlab-hd h3{font-size:24px;margin-top:8px}
+.rlab-nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.rlab-nums>div{background:var(--card2);border:1px solid var(--line);border-radius:18px;padding:18px;min-width:0}
+.rlab-nums b{display:block;font-size:34px;font-weight:900;letter-spacing:-.03em;line-height:1.05}
+.rlab-nums strong{display:block;font-size:14px;margin-top:10px}
+.rlab-nums span{display:block;font-size:13px;color:var(--mute);margin-top:4px}
+.rlab-rep{margin:22px 0 0 20px;display:grid;gap:8px;font-size:15px;color:#d4d4d8}
+.rlab-rep li::marker{color:var(--or);font-weight:800}
+.rlab-rules{display:grid;gap:10px;margin-top:22px}
+.rlab-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.rlab-row>div{border-radius:14px;padding:14px 16px;font-size:14px;border:1px solid var(--line);background:var(--card2)}
+.rlab-row i{display:block;font-style:normal;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.rlab-row .do i{color:var(--ok)}
+.rlab-row .dont i{color:var(--bad)}
+@media (max-width:860px){.rf-top,.rf-reels,.rlab-row{grid-template-columns:minmax(0,1fr)}.rlab-nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.rf,.rlab{padding:18px}.rlab-nums{grid-template-columns:minmax(0,1fr)}.rf-frames{gap:6px}}
+
+.hero2{padding:56px 0 64px;border:0;background:radial-gradient(70% 60% at 82% 10%,rgba(255,106,0,.26),transparent 62%)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center}
+.hgrid p.lead{font-size:20px;color:#d4d4d8}
+.phone{position:relative;width:min(300px,100%);margin:0 auto;aspect-ratio:9/18.6;border-radius:44px;border:9px solid #1b1b1e;background:#000;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 30px 80px rgba(255,106,0,.28)}
+.phone video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+.phone .nt{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:84px;height:22px;border-radius:99px;background:#000;z-index:2}
+.snd{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:3;border:0;cursor:pointer;background:rgba(0,0,0,.66);color:#fff;font:700 12px Inter,sans-serif;padding:8px 14px;border-radius:99px}
+.pcap{text-align:center;font-size:12px;color:var(--mute);margin-top:12px}
+.btn2{display:inline-block;margin-top:24px;background:linear-gradient(90deg,var(--or),var(--gold));color:#000;font-weight:900;padding:17px 34px;border-radius:999px;text-decoration:none;font-size:17px}
+.hnote{margin-top:14px;font-size:13px;color:var(--mute)}
+.postnote{margin-top:22px;padding:14px 18px;border:1px dashed #4a2a0d;border-radius:14px;font-size:14px;color:#d4d4d8}
+.postnote b{color:var(--gold)}
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:32px;align-items:start}
+.cmp h3{margin-bottom:10px;font-size:20px}
+.cmp h3 span{display:block;font-size:13px;font-weight:600;color:var(--mute);margin-top:2px}
+.cmp .shot img{width:100%}
+.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:#000;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.gt{position:relative;aspect-ratio:311/415;overflow:hidden;background:#111}
+.gt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gt.ex{background-image:url(img/k-grid.jpg);background-size:300% 400%}
+.gt.nw:after{content:'';position:absolute;inset:0;border:3px solid var(--or);pointer-events:none}
+.gt .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 40%,rgba(0,0,0,0) 62%,rgba(0,0,0,.6) 100%)}
+.gt .tt{position:absolute;left:7px;right:7px;top:8px;font-family:Anton,Impact,sans-serif;text-transform:uppercase;color:#fff;font-size:clamp(11px,1.7vw,17px);line-height:1.04;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.gt .tt em{font-style:normal;color:var(--or)}
+.gt .tb{position:absolute;left:7px;right:7px;bottom:8px;font-family:Anton,Impact,sans-serif;text-transform:uppercase;color:#fff;font-size:clamp(10px,1.5vw,15px);line-height:1.04}
+.gt .tb em{font-style:normal;color:var(--gold)}
+.gt .ty{position:absolute;top:6px;right:6px;font-size:9px;font-weight:800;background:rgba(0,0,0,.65);color:#fff;padding:2px 6px;border-radius:99px}
+.legend2{margin-top:12px;font-size:13px;color:var(--mute)}
+.legend2 i{display:inline-block;width:12px;height:12px;border:3px solid var(--or);border-radius:3px;margin-right:6px;vertical-align:-2px}
+.why{display:grid;gap:18px;margin-top:32px}
+.why .wr{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;padding:28px 30px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(135deg,#1f1206,#141416 62%)}
+.why h3{font-size:clamp(24px,3vw,32px);line-height:1.1;letter-spacing:-.025em}
+.why p{font-size:15px;color:var(--mute);margin-top:10px}
+.cmpbar{display:grid;gap:12px}
+.cb{display:grid;grid-template-columns:96px minmax(0,1fr) 68px;gap:12px;align-items:center;font-size:13px;color:var(--mute)}
+.cb .trk{height:18px;background:var(--card2);border-radius:99px;overflow:hidden}
+.cb .fil{height:100%;border-radius:99px;background:#3f3f46}
+.cb.w .fil{background:linear-gradient(90deg,var(--or),var(--gold))}
+.cb.w{color:var(--ink);font-weight:700}
+.cb b{font-size:18px;font-weight:900;color:var(--ink);text-align:right}
+.rfx-pick{margin-top:40px}
+.lk2{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card);display:flex;flex-direction:column}
+.lk2 .im{position:relative;aspect-ratio:4/3;overflow:hidden;background:#000}
+.lk2 .im img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;filter:brightness(.8)}
+.lk2 .lock{position:absolute;top:10px;right:10px;width:32px;height:32px;border-radius:10px;background:#000;border:1px solid var(--line);display:grid;place-items:center;font-size:14px}
+.lk2 .tx{padding:14px 16px 16px}
+.lk2 b{font-size:14px;display:block}
+.lk2 span{font-size:12.5px;color:var(--mute);display:block;margin-top:2px}
+.lk2 em{font-style:normal;font-size:12.5px;color:var(--gold);font-weight:700;display:block;margin-top:8px}
+.locked4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.lockline{margin-top:22px;font-size:17px;font-weight:700}
+.wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:24px}
+.wk .dd{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.wk .dd b{display:block;font-size:11px;letter-spacing:.1em;color:var(--mute);margin-bottom:8px}
+.wk .dd i{font-style:normal;display:inline-block;font-size:10px;font-weight:800;padding:2px 7px;border-radius:99px;margin-bottom:8px;color:#000}
+.wk .dd p{font-size:13px;font-weight:700;line-height:1.3}
+.wk .dd span{display:block;font-size:12px;color:var(--mute);margin-top:6px}
+.offer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.of{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.of .ok{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:rgba(74,222,128,.14);color:var(--ok);font-weight:900;margin-bottom:10px}
+.of h3{font-size:18px;line-height:1.25}
+.of p{font-size:14px;color:var(--mute);margin-top:6px}
+.pl .rec{background:#fff;margin-right:6px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px;text-align:left}
+.op{border-radius:24px;padding:28px;border:1px solid var(--line);background:var(--card)}
+.op.go{border-color:var(--or);background:linear-gradient(180deg,#1f1206,#141416 55%)}
+.op h3{font-size:24px;margin-bottom:14px}
+.op li{list-style:none;display:flex;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:15px;color:#d4d4d8}
+.op li i{flex:none;font-style:normal;font-weight:900;width:22px}
+.op.no li i{color:var(--bad)}
+.op.go li i{color:var(--ok)}
+.step{margin:32px auto 0;max-width:640px;font-size:clamp(20px,2.6vw,26px);font-weight:800;line-height:1.25;letter-spacing:-.02em}
+.step em{font-style:normal;color:var(--or)}
+.wapill{display:inline-block;margin-top:22px;background:linear-gradient(90deg,var(--or),var(--gold));color:#000;font-weight:900;padding:16px 30px;border-radius:999px;font-size:16px}
+@media (max-width:860px){
+.hgrid{grid-template-columns:minmax(0,1fr);gap:28px}
+.hgrid p.lead{font-size:17px}
+.cmp,.why .wr,.opts,.offer{grid-template-columns:minmax(0,1fr)}
+.locked4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.wk{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cb{grid-template-columns:84px minmax(0,1fr) 62px}
+}
+@media (max-width:520px){
+.hero2{padding:36px 0 40px}
+.hgrid{gap:22px}
+h1{font-size:clamp(32px,9vw,40px)}
+.phone{width:188px;border-width:7px;border-radius:32px}
+.phone .nt{width:56px;height:14px;top:6px}
+.snd{font-size:10px;padding:6px 10px;bottom:10px}
+.why .wr{padding:20px}
+.op{padding:22px}
+.gt .tt{font-size:10px}
+.gt .tb{font-size:9px}
+}
+
+</style>
+</head>
+<body>
+
+<header class="hero2"><div class="wrap"><div class="hgrid">
+<div>
+<span class="tag">Propuesta para <b>Kairus Fit</b> · @kairusfit</span>
+<h1>Así se ve tu tienda cuando <span class="grad">el contenido se hace solo.</span></h1>
+<p class="lead">Tú grabas 10 minutos. Yo te devuelvo todo listo para subir.</p>
+<a class="btn2" href="#planes">Quiero empezar</a>
+<p class="hnote">Este reel está hecho solo con tus videos. Tú no editaste nada.</p>
+</div>
+<div><div class="phone"><div class="nt"></div><video id="hv" src="reel/reel-muestra-creatina.mp4" poster="reel/cover.jpg" autoplay muted loop playsinline preload="metadata"></video><button class="snd" id="snd" type="button">Activar sonido</button></div><div class="pcap">Reel de muestra con tus videos de @kairusfit</div></div>
+</div></div></header>
+
+<section><div class="wrap">
+<div class="eyebrow">Lo que recibes</div>
+<h2>Esto es lo que te llega cada semana</h2>
+<p class="lead">Un reel, un carrusel y las historias de ese día, con copy, portada y la hora exacta para subir. Todo hecho con tus propias fotos y videos, sin IA de imágenes.</p>
+<div class="piece" id="muestra-lun">
+<div class="ph"><div><h3>Reel · ¿Todavía no conoces la tienda nueva?</h3><p>17 segundos con tu apertura real: la cinta, el brindis, la vitrina y la puerta abierta. Atrae gente que aún no te sigue. Voz profesional con IA, tomas reales de tu tienda.</p></div><div class="chips"><span class="chip o">LUN · ATRAER</span><span class="chip">Reel 9:16</span><span class="chip">17 s</span></div></div>
+<p class="evid" style="margin:0 0 16px">Hecho solo con tus videos de @kairusfit: cortes al ritmo de la voz, subtítulos palabra por palabra y volumen al estándar de Instagram. Tú no editaste nada. La voz de este ejemplo es generada con IA; en tus reels puede ir tu voz o la de quien elijas.</p>
+<div class="strip" id="reelstrip">
+<div class="fr"><img src="img/seq/r2-1.jpg" alt=""><div class="sh"></div><div class="n">0,5 s</div><div class="bot">¿Todavía no conoces la tienda nueva de Jardín?</div></div>
+<div class="fr"><img src="img/seq/r2-2.jpg" alt=""><div class="sh"></div><div class="n">4 s</div><div class="bot">La abrimos con cinta roja y brindis.</div></div>
+<div class="fr"><img src="img/seq/r2-3.jpg" alt=""><div class="sh"></div><div class="n">6,3 s</div><div class="bot">Suplementos, ropa y accesorios, en un solo lugar.</div></div>
+<div class="fr"><img src="img/seq/r2-4.jpg" alt=""><div class="sh"></div><div class="n">10,7 s</div><div class="bot">y lo celebraron con nosotros.</div></div>
+<div class="fr"><img src="img/seq/r2-5.jpg" alt=""><div class="sh"></div><div class="n">16 s</div><div class="bot">¡Escríbenos Kairus!</div></div>
+</div>
+<div class="meta">
+<div><b>Copy</b>¿Todavía no conoces la tienda nueva de Jardín? 🧡
+Suplementos, ropa y accesorios en un solo lugar.
+La puerta está abierta: escríbenos KAIRUS y te contamos qué tenemos para ti 💪</div>
+<div><b>Hashtags · horario</b>#jardinantioquia #suroesteantioqueño #suplementos #ropadeportiva #gymcolombia #kairusfit
+Horario de arranque, se ajusta con tus datos a partir de la semana 2.</div>
+</div>
+</div>
+
+<div class="piece">
+<div class="ph"><div><h3>Carrusel · Así nació Kairus</h3><p>Tu historia real es tu mejor contenido: tus publicaciones de historia sacan 7 veces más likes que tus anuncios. Esto genera confianza antes de vender.</p></div><div class="chips"><span class="chip g">MIÉ · CONFIAR</span><span class="chip">Carrusel 4:5</span><span class="chip">5 slides</span></div></div>
+<div class="strip">
+<div class="fr sq"><img src="img/seq/paint.jpg" alt=""><div class="sh"></div><div class="n">1/5</div><div class="top">Hace un mes esto era una <em>pared en blanco</em></div></div>
+<div class="fr sq"><img src="img/seq/mop.jpg" alt=""><div class="sh"></div><div class="n">2/5</div><div class="top">Lo pintamos y limpiamos <em>nosotros</em></div></div>
+<div class="fr sq"><img src="img/seq/door.jpg" alt=""><div class="sh"></div><div class="n">3/5</div><div class="top">Y un día <em>abrimos</em> la puerta</div></div>
+<div class="fr sq"><img src="img/seq/toast.jpg" alt=""><div class="sh"></div><div class="n">4/5</div><div class="top">Y ustedes <em>llenaron</em> la tienda</div></div>
+<div class="fr sq"><img src="img/seq/duo.jpg" alt=""><div class="sh"></div><div class="n">5/5</div><div class="bot fin">Gracias, Jardín.<br><em>Ven y conócenos</em></div></div>
+</div>
+<div class="meta">
+<div><b>Copy</b>De pared en blanco a tienda llena 🧡
+Así nació Kairus Fit: con nuestras manos, en Jardín y para Jardín.
+Gracias a cada uno de los que vinieron. Guarda este post y etiqueta a quien entrena contigo.</div>
+<div><b>Por qué funciona</b>Persona real + historia + gratitud. Es el mismo patrón de tus 2 posts con más likes.</div>
+</div>
+</div>
+
+<div class="piece">
+<div class="ph"><div><h3>Historias · Te armamos tu combo</h3><p>Ruta corta de venta: pregunta, solución, confianza y pedido. La encuesta te dice qué público tienes y quien vota ya está conversando contigo.</p></div><div class="chips"><span class="chip w">VIE · VENDER</span><span class="chip">4 historias</span></div></div>
+<div class="strip">
+<div class="fr"><img src="img/seq/wings.jpg" alt=""><div class="band"></div><div class="sh"></div><div class="n">1/4</div><div class="top">¿Tú qué <em>entrenas?</em></div><div class="poll"><b>Vota 👇</b><span>🏋️ Gym</span><span>⚽ Cancha</span></div></div>
+<div class="fr"><img src="img/seq/counter.jpg" alt=""><div class="sh"></div><div class="n">2/4</div><div class="top">Te armamos tu combo <em>según tu deporte</em></div><div class="bot">Proteína + creatina + lo que necesites</div></div>
+<div class="fr"><img src="img/seq/street.jpg" alt=""><div class="sh"></div><div class="n">3/4</div><div class="top">Envíos a <em>todo el país</em></div><div class="bot">O ven a la tienda en Jardín</div></div>
+<div class="fr"><img src="img/seq/duo.jpg" alt=""><div class="sh"></div><div class="n">4/4</div><div class="top">Escríbenos y <em>listo</em></div><div class="stk">💬 Escribe COMBO</div><div class="bot">Paga en cuotas con Addi</div></div>
+</div>
+</div>
+
+<div class="postnote"><b>Quién publica:</b> lo subes a la hora que te digo; las encuestas y stickers de las historias los pones tú en la app.</div>
+
+<div class="flow">
+<div class="wa">
+<div class="hdw"><i>B</i><div>Brayan · Kairus Fit<span>así te llega cada pieza para aprobar</span></div></div>
+<div class="msg in"><img src="img/seq/counter.jpg" alt="">Reel del lunes listo: "¿Todavía no conoces la tienda nueva?" Con voz, subtítulos y copy. Súbelo hoy a las 6:30 p. m.<small>6:10 p. m.</small></div>
+<div class="msg out">Dale 👍<small>6:12 p. m.</small></div>
+<div class="msg in">Listo ✅ El miércoles te llega el carrusel y el jueves te mando cómo le fue.<small>6:12 p. m.</small></div>
+</div>
+<div class="rep">
+<div class="rh"><b>Reporte · Reel tienda nueva</b><span class="st">Se llena a las 48 h</span></div>
+<div class="rgrid">
+<div><span>Vistas</span><b>—</b></div>
+<div><span>Cuentas nuevas alcanzadas</span><b>—</b></div>
+<div><span>Guardados y compartidos</span><b>—</b></div>
+<div><span>Mensajes con KAIRUS</span><b>—</b></div>
+</div>
+<div class="rnext"><b>Qué sigue:</b> la pieza que gane define la siguiente semana. Si abrir con una persona supera a tus reels actuales, se graba el próximo: "¿Whey o vegana?".</div>
+</div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="eyebrow">Tu perfil</div>
+<h2>Así quedaría tu perfil</h2>
+<p class="lead">Mismo perfil, otra impresión: tus mejores publicaciones mezcladas con las piezas hechas para ti, con una sola línea visual.</p>
+<div class="cmp">
+<div><h3>Tu perfil hoy<span>Cada pieza con otra fuente y otro estilo</span></h3><div class="shot"><img src="img/k-grid.jpg" alt="Grid actual de Kairus Fit"></div></div>
+<div><h3>Tu perfil con el plan<span>Piezas nuevas junto a tus publicaciones de hoy</span></h3><div class="mgrid"><div class="gt nw"><img src="reel/cover.jpg" alt=""><div class="ty">REEL</div></div><div class="gt ex" style="background-position:100% 0.0%"></div><div class="gt nw"><img src="img/seq/paint.jpg" alt=""><div class="sh"></div><div class="tt">Hace un mes esto era una <em>pared en blanco</em></div><div class="ty">CARRUSEL</div></div><div class="gt ex" style="background-position:0% 66.667%"></div><div class="gt nw"><img src="img/seq/counter.jpg" alt=""><div class="sh"></div><div class="tt">Te armamos tu combo <em>según tu deporte</em></div><div class="ty">HISTORIA</div></div><div class="gt ex" style="background-position:50% 0.0%"></div><div class="gt nw"><img src="img/seq/duo.jpg" alt=""><div class="sh"></div><div class="tb">Gracias, Jardín.<br><em>Ven y conócenos</em></div><div class="ty">CARRUSEL</div></div><div class="gt ex" style="background-position:50% 66.667%"></div><div class="gt nw"><img src="img/seq/wings.jpg" alt=""><div class="sh"></div><div class="tt">¿Tú qué <em>entrenas?</em></div><div class="ty">HISTORIA</div></div><div class="gt ex" style="background-position:0% 0.0%"></div><div class="gt nw"><img src="img/seq/street.jpg" alt=""><div class="sh"></div><div class="tt">Envíos a <em>todo el país</em></div><div class="ty">HISTORIA</div></div><div class="gt ex" style="background-position:0% 33.333%"></div></div><div class="legend2"><i></i>Borde naranja: pieza hecha para ti. Sin borde: tu publicación de hoy.</div></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="eyebrow">Por qué esto vende</div>
+<h2>Dos cosas que ya están medidas</h2>
+<p class="lead">No son promesas. Salen de tu perfil y de 10 referentes de tu categoría.</p>
+<div class="why">
+<div class="wr"><div><h3>Tus historias reales sacan 7 veces más que tus anuncios.</h3><p>Promedio de likes en tus publicaciones: cuando cuentas algo que pasó en la tienda, la gente reacciona. Cuando anuncias un producto, no.</p></div>
+<div class="cmpbar"><div class="cb w"><span>Historias reales</span><div class="trk"><div class="fil" style="width:100%"></div></div><b>75</b></div><div class="cb"><span>Anuncios</span><div class="trk"><div class="fil" style="width:14.7%"></div></div><b>11</b></div></div></div>
+<div class="wr"><div><h3>Los reels que más gustan abren con una persona en cámara.</h3><p>Lo medimos en 20 reels de 10 referentes: los más gustados abren con una persona en los primeros 2 segundos. Todos los medidos, solo el 64 %.</p></div>
+<div class="cmpbar"><div class="cb w"><span>Los más gustados</span><div class="trk"><div class="fil" style="width:100%"></div></div><b>100 %</b></div><div class="cb"><span>Todos los medidos</span><div class="trk"><div class="fil" style="width:64%"></div></div><b>64 %</b></div></div></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="eyebrow">Referentes</div>
+<h2>A quién miramos para decidir qué subes</h2>
+<p class="lead">Analicé a 10 referentes de tu categoría, de Medellín a marcas globales. Estos 3 ya están abiertos, con el reel medido y lo que Kairus copia de cada uno.</p>
+<div class="rf-list">
+<article class="rf" id="rf-healthysportsco"><header class="rf-head"><h3>@healthysportsco</h3><div class="rf-chips"><span class="chip o">Referente 1 · Colombia</span><span class="chip">Nutrición deportiva</span></div></header>
+<div class="rf-top"><div><div class="shot tall"><img src="img/h-grid.jpg" alt="Grid de @healthysportsco"></div><div class="cap">Perfil público de @healthysportsco, últimas 12 publicaciones, 5 dic 2026</div></div>
+<div class="copy"><div class="vs"><div><b>7</b><span>likes promedio en sus 9 posts propios de producto</span></div><div class="w"><b class="grad">456</b><span>likes promedio en 3 reels hechos con creadores</span></div></div>
+<h3>Qué hacen</h3><p class="rf-sum">Marca colombiana de nutrición deportiva, 4.615 seguidores, 348 publicaciones, con producción de estudio impecable. Sus fotos de producto sacan entre 2 y 13 likes. Cuando una persona real habla del producto en un reel en colaboración, el mismo perfil saca 90, 357 y 920.</p></div></div>
+<div class="rf-reels"><div class="rf-reel"><div class="rf-rh"><b>920 likes</b><span>Su reel más visto · 72,6 s</span></div><p class="rf-hook">Una creadora habla a cámara con el producto en la mano: "Si haces actividad física y no sabes qué es este liquidito rojo que estoy tomando…"</p><div class="rf-chips"><span class="chip o">Voz: Sí</span><span class="chip o">Subtítulos palabra por palabra</span><span class="chip o">Persona en los primeros 2 s: Sí</span></div></div>
+<div class="rf-reel rf-one"><p class="rf-hook">Es un reel en colaboración: sale en el perfil de la marca y en el de la creadora al mismo tiempo.</p></div></div>
+<div class="rf-apply"><b>Qué copia Kairus</b><p>Reels en colaboración con una persona real, gancho en pregunta con el producto en la mano y subtítulos grandes. No copia las fotos de producto de estudio como base del feed.</p></div></article>
+<article class="rf" id="rf-musclefitnesstoremedellin"><header class="rf-head"><h3>@musclefitnesstoremedellin</h3><div class="rf-chips"><span class="chip o">Referente 2 · tu competencia en Medellín</span><span class="chip">Tienda de suplementos</span></div></header>
+<div class="rf-top"><div><div class="shot tall"><img src="img/ref/musclefitnesstoremedellin-grid.jpg" alt="Grid de @musclefitnesstoremedellin"></div><div class="cap">Perfil público de @musclefitnesstoremedellin</div></div>
+<div class="copy"><div class="vs"><div><b>6</b><span>likes promedio en sus posts</span></div><div class="w"><b class="grad">8</b><span>likes promedio en sus reels</span></div></div>
+<h3>Qué hacen</h3><p class="rf-sum">Tienda de suplementos en Medellín con 31K seguidores y casi nadie reacciona. Flyers de oferta y de lanzamiento, sin ninguna persona. Tiene mucha más audiencia que tú y aun así no mueve a nadie: seguidores no son ventas.</p></div></div>
+<div class="rf-reels"><div class="rf-reel"><div class="rf-rh"><b>13 likes</b><span>Su reel más visto · 37,7 s</span></div><p class="rf-hook">Pantalla negra y luego el producto en 3D de alambre</p><div class="rf-chips"><span class="chip o">Voz: Sí</span><span class="chip">Persona en los primeros 2 s: No</span></div><div class="rf-frames"><img src="img/ref/musclefitnesstoremedellin-1-f1.jpg" alt="Cuadro 1 del reel medido de musclefitnesstoremedellin"><img src="img/ref/musclefitnesstoremedellin-1-f2.jpg" alt="Cuadro 2 del reel medido de musclefitnesstoremedellin"><img src="img/ref/musclefitnesstoremedellin-1-f3.jpg" alt="Cuadro 3 del reel medido de musclefitnesstoremedellin"></div></div><div class="rf-reel rf-one"><p class="rf-hook">Su otro reel dura 62,5 s y saca 4 likes.</p></div></div>
+<div class="rf-apply"><b>Qué copia Kairus</b><p>Un reel con Cristian en la tienda saludando por nombre al cliente que llega, en vez de un flyer de oferta. Lo que su competencia no hace: poner una cara conocida frente a la cámara.</p></div></article>
+<article class="rf" id="rf-optimumnutrition"><header class="rf-head"><h3>@optimumnutrition</h3><div class="rf-chips"><span class="chip o">Referente 3 · el reel más gustado de los 10</span><span class="chip">Marca de suplementos</span></div></header>
+<div class="rf-top"><div><div class="shot tall"><img src="img/ref/optimumnutrition-grid.jpg" alt="Grid de @optimumnutrition"></div><div class="cap">Perfil público de @optimumnutrition</div></div>
+<div class="copy"><div class="vs"><div><b>2.045</b><span>likes promedio en sus posts propios</span></div><div class="w"><b class="grad">79.993</b><span>likes promedio en sus colaboraciones</span></div></div>
+<h3>Qué hacen</h3><p class="rf-sum">Las colaboraciones valen 39 veces un post propio. Colaboran con quien ya tiene la audiencia y muestran a esa persona haciendo lo suyo, no posando con el tarro.</p></div></div>
+<div class="rf-reels"><div class="rf-reel"><div class="rf-rh"><b>156.000 likes</b><span>Su reel más visto · 89,6 s</span></div><p class="rf-hook">Colaboración con un famoso en acción en un simulador de F1</p><div class="rf-chips"><span class="chip o">Voz: Sí</span><span class="chip o">Persona en los primeros 2 s: Sí</span></div><div class="rf-frames"><img src="img/ref/optimumnutrition-1-f1.jpg" alt="Cuadro 1 del reel medido de optimumnutrition"><img src="img/ref/optimumnutrition-1-f2.jpg" alt="Cuadro 2 del reel medido de optimumnutrition"><img src="img/ref/optimumnutrition-1-f3.jpg" alt="Cuadro 3 del reel medido de optimumnutrition"></div></div><div class="rf-reel rf-one"><p class="rf-hook">Su segundo reel, también con un famoso entre cámaras, saca 10.000 likes.</p></div></div>
+<div class="rf-apply"><b>Qué copia Kairus</b><p>Un reel en colaboración con un entrenador del gym de Jardín o un equipo de fútbol local, publicado en los dos perfiles. No copia pagar famosos: no hace falta.</p></div></article>
+</div>
+<p class="lockline rfx-pick">Los otros 7 se abren el día 1 del plan, con lo que cada uno hace mejor que tú hoy.</p>
+<div class="locked4"><div class="lk2"><div class="im"><img src="img/lock/myprotein.jpg" alt="Perfil bloqueado"><div class="lock">🔒</div></div><div class="tx"><b>Marca global de proteína</b><span>Reino Unido · millones de seguidores</span><em>Sus reels sacan 4 veces más que sus fotos. El formato exacto.</em></div></div><div class="lk2"><div class="im"><img src="img/lock/gymshark.jpg" alt="Perfil bloqueado"><div class="lock">🔒</div></div><div class="tx"><b>Marca global de ropa gym</b><span>Reino Unido · millones de seguidores</span><em>Gana el humor de comunidad, no el producto.</em></div></div><div class="lk2"><div class="im"><img src="img/lock/prozis.jpg" alt="Perfil bloqueado"><div class="lock">🔒</div></div><div class="tx"><b>Marca europea de suplementos</b><span>Portugal · tienda online</span><em>Los reels de descuento le ganan a las tarjetas de producto.</em></div></div><div class="lk2"><div class="im"><img src="img/lock/dymatize.jpg" alt="Perfil bloqueado"><div class="lock">🔒</div></div><div class="tx"><b>Marca de proteína aislada</b><span>Estados Unidos · se vende en Colombia</span><em>Una creadora eligiendo sabor: 14 veces sus posts propios.</em></div></div><div class="lk2"><div class="im"><img src="img/lock/muscletech.jpg" alt="Perfil bloqueado"><div class="lock">🔒</div></div><div class="tx"><b>Marca de suplementos</b><span>Estados Unidos · atletas patrocinados</span><em>El sorteo que trajo comentarios pero no alcance.</em></div></div><div class="lk2"><div class="im"><img src="img/lock/youngla.jpg" alt="Perfil bloqueado"><div class="lock">🔒</div></div><div class="tx"><b>Marca de ropa gym</b><span>Estados Unidos · lanzamientos por colección</span><em>Por qué en ropa el carrusel le gana al reel.</em></div></div><div class="lk2"><div class="im"><img src="img/lock/nutrexresearch.jpg" alt="Perfil bloqueado"><div class="lock">🔒</div></div><div class="tx"><b>Marca de pre-entrenos</b><span>Estados Unidos · venta en tiendas</span><em>Mostrar solo el producto: el patrón que deja todo plano.</em></div></div></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="eyebrow">Tu semana</div>
+<h2>Cada día es una secuencia</h2>
+<p class="lead">Nada se sube porque toca. Cada pieza atrae gente nueva, genera confianza o cierra el pedido.</p>
+<div class="wk"><div class="dd"><b>LUN</b><i class="t1">ATRAER</i><p>¿Ya conoces la tienda nueva?</p><span>Reel + historias</span></div><div class="dd"><b>MAR</b><i class="t1">ATRAER</i><p>Reel con gimnasio aliado</p><span>Reel colaborativo + historias</span></div><div class="dd"><b>MIÉ</b><i class="t2">CONFIAR</i><p>Así nació Kairus</p><span>Carrusel + historias</span></div><div class="dd"><b>JUE</b><i class="t2">CONFIAR</i><p>¿Whey o vegana? en 30 s</p><span>Reel + historias</span></div><div class="dd"><b>VIE</b><i class="t3">VENDER</i><p>Combo de la semana</p><span>Carrusel + historias</span></div><div class="dd"><b>SÁB</b><i class="t1">ATRAER</i><p>Reto en cancha con clientes</p><span>Reel + historias</span></div><div class="dd"><b>DOM</b><i class="t3">VENDER</i><p>Encuesta y pedido</p><span>Solo historias</span></div></div>
+</div></section>
+
+<section id="planes"><div class="wrap">
+<div class="eyebrow">Planes</div>
+<h2>Dos formas de trabajar juntos</h2>
+<p class="lead">Esto no es un community manager. Es Arise, el sistema de crecimiento con el que armé esta propuesta. Lo puedes usar tú con el Plan Creador, o lo manejo yo por ti con el Plan Pro. En los dos hay una parte fija y una comisión sobre lo que vendes gracias al contenido: si tú vendes más, yo gano más.</p>
+<div class="plans two-p">
+<div class="pl"><span class="badge" style="background:var(--gold)">Plan Creador · Lo haces tú con Arise</span><h3>Arise Creador, configurado para Kairus</h3><p class="sub">Arise puede hacer lo mismo que en el Plan Pro. La diferencia es quién lo maneja: aquí lo controlas tú y le pides cada pieza.</p>
+<ul><li>Auditoría completa con los 10 referentes</li><li>Arise Creador configurado con tu marca, tus referentes y tus funciones: atraer, confiar, vender</li><li>Le pides y te arma: calendario, guiones, reels editados con subtítulos, carruseles, historias, copy, portadas y reporte</li><li>Un lab por semana: tú lo lanzas, Arise te dice qué ganó</li><li>Una sesión semanal conmigo para enseñarte a manejarlo y ajustar</li><li>Arise corre sobre Claude: la licencia de Claude y la voz IA, si la usas, van a tu cuenta</li></ul>
+<div class="price"><b>$250.000 / mes + 5%</b><span>de las ventas atribuidas al contenido ese mes</span></div></div>
+<div class="pl main"><span class="badge rec">Recomendado</span><span class="badge">Plan Pro · Yo lo manejo todo</span><h3>Yo manejo Arise y las licencias por ti</h3><p class="sub">El mismo Arise, pero lo manejo yo. Tú no le pides nada: grabas, apruebas y subes lo que te llega listo. Yo pongo el criterio, las horas y las licencias de IA: Claude y voz.</p>
+<ul><li>Todo lo del Plan Creador, pedido, revisado y corregido por mí</li><li>Cada pieza pasa por mi criterio antes de llegarte</li><li>Copy, portadas y la hora exacta para subir cada pieza</li><li>Historias con ruta de venta: encuesta, combo, pedido</li><li>Alianzas con gimnasios y creadores del Suroeste</li><li>Seguimiento de mensajes por palabra clave</li><li>Plan de crecimiento mensual con los resultados</li></ul>
+<div class="price"><b>$400.000 / mes + 8%</b><span>de las ventas atribuidas al contenido ese mes</span></div></div>
+</div>
+<div class="rule" style="margin:16px 0 0"><b>Cómo se mide la comisión:</b> solo cuenta lo que se puede rastrear. Palabra clave en WhatsApp (KAIRUS, COMBO), código por campaña y link de seguimiento. Cada mes ves la lista de ventas atribuidas y tú la validas.</div>
+<h3 style="margin-top:44px">Lo que va incluido</h3>
+<div class="offer">
+<div class="of"><span class="ok">✓</span><h3>Montaje incluido</h3><p>Yo dejo Arise listo para Kairus sin costo: tu marca, tus referentes, las plantillas y la primera semana planeada.</p></div>
+<div class="of"><span class="ok">✓</span><h3>Paga 3 meses por adelantado y el 4.º va por mi cuenta</h3><p>Aplica a la parte fija: el cuarto mes no pagas cuota fija. La comisión sobre las ventas atribuidas sigue aplicando.</p></div>
+<div class="of"><span class="ok">✓</span><h3>Garantía de entrega</h3><p>Si en el mes 1 no recibes las piezas y el reporte semanal prometidos, no pagas la cuota fija del mes 2. Garantizo lo que te entrego, nunca las ventas.</p></div>
+<div class="of"><span class="ok">✓</span><h3>El mes 1 es un piloto</h3><p>Sin permanencia. Sigues solo si ves resultados.</p></div>
+</div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+<div class="eyebrow">Las dos opciones</div>
+<h2>Seguir igual, o empezar el lunes</h2>
+<div class="opts">
+<div class="op no"><h3>Seguir igual</h3><ul><li><i>✕</i>Editando hasta la madrugada.</li><li><i>✕</i>Pagando IAs que no entregan.</li><li><i>✕</i>Publicando sin saber qué funciona.</li></ul></div>
+<div class="op go"><h3>Empezar el lunes</h3><ul><li><i>✓</i>10 minutos de grabación.</li><li><i>✓</i>Todo te llega listo para subir.</li><li><i>✓</i>Un reporte cada 48 h.</li></ul></div>
+</div>
+<p class="step">Respóndeme <em>"dale"</em> por WhatsApp y en 48 h tienes tu primera secuencia lista.</p>
+<span class="wapill">Respóndeme "dale" en nuestro chat</span>
+</div></section>
+
+<footer>Propuesta preparada por Brayan Oviedo</footer>
+<script>
+const v=document.getElementById('hv');
+const b=document.getElementById('snd');
+b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Activar sonido':'Silenciar'});
+</script>
+</body>
+</html>
