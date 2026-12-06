@@ -367,6 +367,143 @@ h1{font-size:clamp(32px,9vw,40px)}
 @media (max-width:860px){.pf-wrap{grid-template-columns:minmax(0,1fr);gap:28px}}
 @media (max-width:520px){.pf-row p{grid-template-columns:minmax(0,1fr);gap:2px}}
 
+.sk{display:block;height:7px;border-radius:99px;background:rgba(255,255,255,.3)}
+.sk.w55{width:55%}.sk.w60{width:60%}.sk.w70{width:70%}.sk.w80{width:80%}.sk.w90{width:90%}
+.vh-nt{position:absolute;top:7px;left:50%;transform:translateX(-50%);width:54px;height:13px;border-radius:99px;background:#000}
+.vh-bar{display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:1px solid #1f2c34}
+.vh-bar .sk{flex:none}
+.vh-av{flex:none;width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--or),var(--gold))}
+.vh-msgs{display:flex;flex-direction:column;gap:8px;flex:1}
+.vh-in{display:flex;align-items:center;gap:8px;background:#1f2c34;border-radius:99px;padding:6px 8px 6px 14px}
+.vh-in .sk{flex:1}
+.vh-in i{flex:none;width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,var(--or),var(--gold));color:#000;display:grid;place-items:center}
+.vh-in svg{width:13px;height:13px}
+.vb{position:relative;max-width:86%;padding:8px 10px;border-radius:12px}
+.vb .sk{margin-top:6px;background:rgba(255,255,255,.34)}
+.vb-in{align-self:flex-start;background:#202c33;border-top-left-radius:4px}
+.vb-out{align-self:flex-end;background:#005c4b;border-top-right-radius:4px;min-width:60%}
+.vb img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px}
+.vb em{display:flex;justify-content:flex-end;margin-top:4px;font-style:normal;color:rgba(255,255,255,.7)}
+.vb em svg{width:14px;height:14px}
+.vb em.ok{color:#53bdeb}
+.vb b{display:block;font-size:15px;font-weight:700;color:#fff}
+.vb-send{animation:vsend .7s .4s cubic-bezier(.2,.8,.2,1) both}
+.vh{position:relative;height:252px;overflow:hidden;background:radial-gradient(70% 90% at 50% 100%,rgba(255,106,0,.32),transparent 70%),linear-gradient(180deg,#1b1209,#141416)}
+.vh-ph{position:absolute;left:50%;top:26px;transform:translateX(-50%);width:176px;min-height:300px;border-radius:30px 30px 0 0;border:6px solid #1b1b1e;border-bottom:0;background:#0b141a;padding:26px 10px 10px;display:flex;flex-direction:column;gap:8px;box-shadow:0 0 0 1px var(--line),0 0 50px rgba(255,106,0,.3);z-index:2}
+.vh-back{position:absolute;overflow:hidden;border-radius:12px;border:2px solid #1b1b1e;box-shadow:0 12px 30px rgba(0,0,0,.5);z-index:1}
+.vh-back img{display:block;width:100%;height:100%;object-fit:cover}
+.vh-b1{left:calc(50% - 168px);top:52px;width:88px;aspect-ratio:4/5;transform:rotate(-9deg)}
+.vh-b2{left:calc(50% + 86px);top:34px;width:78px;aspect-ratio:9/16;transform:rotate(8deg)}
+.vh-pro{display:flex;align-items:center;justify-content:center}
+.vh-glow{position:absolute;left:50%;top:50%;width:260px;height:260px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(245,179,1,.3),transparent 65%)}
+.vd{position:relative;border-radius:16px;overflow:hidden;border:3px solid #0b141a;background:#0b141a;box-shadow:0 14px 34px rgba(0,0,0,.55)}
+.vd img{display:block;width:100%;height:100%;object-fit:cover}
+.vd em{position:absolute;right:6px;bottom:6px;display:grid;place-items:center;width:26px;height:20px;border-radius:99px;background:rgba(0,0,0,.65);color:#53bdeb}
+.vd em svg{width:14px;height:14px}
+.vd-1{width:92px;aspect-ratio:9/16;transform:rotate(-7deg);z-index:1}
+.vd-2{width:118px;aspect-ratio:4/5;margin-left:-26px;z-index:3;transform:translateY(-4px)}
+.vd-3{width:92px;aspect-ratio:9/16;margin-left:-26px;transform:rotate(7deg);z-index:2}
+.vplans{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:18px;margin-top:30px;align-items:stretch}
+.vcard{position:relative;overflow:hidden;border-radius:26px;border:1px solid var(--line);background:var(--card);min-width:0}
+.vcard-pro{border:2px solid transparent;background:linear-gradient(180deg,#1f1206,#141416 45%) padding-box,linear-gradient(135deg,var(--or),var(--gold)) border-box;box-shadow:0 0 70px rgba(255,106,0,.26),0 0 0 1px rgba(255,106,0,.2)}
+.vribbon{position:absolute;top:24px;right:-42px;width:170px;text-align:center;transform:rotate(45deg);background:linear-gradient(90deg,var(--or),var(--gold));color:#000;font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;padding:6px 0;z-index:6;box-shadow:0 6px 20px rgba(255,106,0,.4)}
+.vbody{padding:24px}
+.vbadge{display:inline-block;font-size:11px;font-weight:800;color:#000;background:var(--or);padding:4px 10px;border-radius:99px;margin-bottom:10px}
+.vbadge-g{background:var(--gold)}
+.vbody h3{font-size:22px;line-height:1.2}
+.vsub{font-size:14px;color:var(--mute);margin:6px 0 0}
+.vvol{display:flex;flex-wrap:wrap;gap:14px 20px;margin-top:18px;padding:14px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.vg{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.vg-s{flex-basis:100%;flex-direction:row;align-items:center;gap:12px}
+.vt{display:grid;gap:5px}
+.vt-r{grid-template-columns:repeat(4,46px)}
+.vt-c{grid-template-columns:repeat(2,62px)}
+.vt img{display:block;width:100%;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.vt-r img{aspect-ratio:9/16}
+.vt-c img{aspect-ratio:4/5}
+.vl{margin-top:7px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.vg-s .vl{margin-top:0}
+.vdots{display:flex;gap:6px}
+.vdots i{display:block;width:28px;height:28px;border-radius:50%;padding:2px;background:linear-gradient(135deg,var(--or),var(--gold))}
+.vdots img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid var(--card)}
+.vprice{margin-top:18px}
+.vprice b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(30px,3.6vw,44px);line-height:1.05;letter-spacing:.01em}
+.vprice span{display:block;font-size:13px;color:var(--mute);margin-top:4px}
+.vlist{display:grid;gap:8px;margin-top:18px}
+.vr{list-style:none;display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.025);font-size:14px;color:#d4d4d8}
+.vr b{font-weight:700;color:var(--ink)}
+.vri{flex:none;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:rgba(255,106,0,.15);color:var(--or)}
+.vri svg{width:16px;height:16px}
+.vcard-pro .vri{background:linear-gradient(135deg,rgba(255,106,0,.25),rgba(245,179,1,.2));color:var(--gold)}
+.vrules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px;border:1px dashed #4a2a0d;border-radius:18px;background:linear-gradient(135deg,#1f1206,#141416 60%);overflow:hidden}
+.vru{display:flex;gap:14px;align-items:flex-start;padding:18px 20px}
+.vru+.vru{border-left:1px solid var(--line)}
+.vru-i{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--or),var(--gold));color:#000}
+.vru-i svg{width:20px;height:20px}
+.vru p{font-size:14px;color:#d4d4d8}
+.vru b{color:var(--gold)}
+.vinc{margin-top:44px}
+.vgifts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
+.vg-t{position:relative;overflow:hidden;border-radius:20px;border:1px solid var(--line);background:linear-gradient(180deg,#1b1209,var(--card) 55%);padding:26px 20px 22px}
+.vg-t:before{content:'';position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--or),var(--gold))}
+.vg-t .ok{position:absolute;top:16px;right:14px;display:grid;place-items:center;width:24px;height:24px;border-radius:8px;background:rgba(74,222,128,.14);color:var(--ok);font-weight:900;font-size:13px}
+.vg-i{display:grid;place-items:center;width:54px;height:54px;border-radius:17px;background:linear-gradient(135deg,var(--or),var(--gold));color:#1a0d00;box-shadow:0 10px 30px rgba(255,106,0,.3)}
+.vg-i svg{width:28px;height:28px}
+.vg-t h3{font-size:17px;line-height:1.25;margin:16px 0 6px}
+.vg-t p{font-size:13.5px;color:var(--mute)}
+.vg-seal{border-color:rgba(245,179,1,.5);background:radial-gradient(90% 60% at 50% 0%,rgba(245,179,1,.18),transparent 70%),linear-gradient(180deg,#1b1209,var(--card) 55%)}
+.vg-shield{width:auto;height:auto;border-radius:0;background:none;box-shadow:none;color:var(--gold);filter:drop-shadow(0 0 16px rgba(245,179,1,.55));justify-content:start}
+.vg-shield svg{width:62px;height:62px}
+.vba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px;text-align:left}
+.vop{position:relative;overflow:hidden;border-radius:26px;border:1px solid var(--line);background:#0d0d0e;min-height:470px;display:flex;flex-direction:column;justify-content:flex-end}
+.vop-go{border-color:var(--or);box-shadow:0 0 80px rgba(255,106,0,.3),0 0 0 1px rgba(255,106,0,.25)}
+.vop:after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(10,10,11,0) 30%,rgba(10,10,11,.9) 56%,#0a0a0b 100%)}
+.vop-go:after{background:linear-gradient(180deg,rgba(10,10,11,0) 30%,rgba(10,10,11,.88) 56%,#0a0a0b 100%),radial-gradient(70% 50% at 50% 100%,rgba(255,106,0,.25),transparent 70%)}
+.vcol{position:absolute;left:0;right:0;top:0;height:55%;display:grid;gap:3px;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}
+.vcol img{display:block;width:100%;height:100%;object-fit:cover}
+.vcol-no img{filter:grayscale(1) brightness(.5) contrast(.9)}
+.vcol-go{gap:6px;padding:10px}
+.vcol-go img{border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.5);filter:saturate(1.18)}
+.vcol-go .c-reel{grid-column:1;grid-row:1/3}
+.vcol-go .c-car{grid-column:2/4;grid-row:1}
+.vcol-go .c-s1{grid-column:2;grid-row:2}
+.vcol-go .c-s2{grid-column:3;grid-row:2}
+.vop-t{position:relative;z-index:2;padding:0 24px 24px}
+.vop-t h3{font-size:26px;margin-bottom:10px}
+.vop-t ul{display:grid;gap:8px}
+.vop-t li{list-style:none;display:flex;gap:12px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(10,10,11,.7);font-size:15px;color:#e4e4e7}
+.vop-no li{color:#a1a1aa}
+.vop-t li i{flex:none;width:18px;font-style:normal;font-weight:900}
+.vop-no li i{color:var(--bad)}
+.vop-go li i{color:var(--ok)}
+.vclose{display:grid;grid-template-columns:300px minmax(0,1fr);gap:44px;align-items:center;max-width:860px;margin:48px auto 0;text-align:left}
+.vphone{position:relative;width:min(300px,100%);border-radius:38px;border:8px solid #1b1b1e;background:#0b141a;padding:34px 12px 12px;display:flex;flex-direction:column;gap:10px;box-shadow:0 0 0 1px var(--line),0 24px 70px rgba(255,106,0,.3)}
+.vphone .vh-nt{width:64px;height:16px;top:9px}
+.vclose-t .step{margin:0;max-width:none}
+a.wapill{text-decoration:none}
+.vclose .wapill{animation:vpulse 2.8s ease-in-out infinite}
+@keyframes vsend{from{opacity:0;transform:translateY(12px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes vpulse{0%,100%{box-shadow:0 0 0 0 rgba(255,106,0,.4)}60%{box-shadow:0 0 0 16px rgba(255,106,0,0)}}
+@media (max-width:1000px){.vgifts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){
+.vplans,.vba{grid-template-columns:minmax(0,1fr)}
+.vrules{grid-template-columns:minmax(0,1fr)}
+.vru+.vru{border-left:0;border-top:1px solid var(--line)}
+.vclose{grid-template-columns:minmax(0,1fr);gap:28px;text-align:center;justify-items:center}
+}
+@media (max-width:520px){
+.vgifts{grid-template-columns:minmax(0,1fr)}
+.vbody{padding:18px}
+.vop{min-height:440px}
+.vop-t{padding:0 16px 18px}
+.vh-b1{left:calc(50% - 150px)}
+.vh-b2{left:calc(50% + 82px)}
+.vt-r{grid-template-columns:repeat(4,40px)}
+.vt-c{grid-template-columns:repeat(2,54px)}
+.vvol{gap:14px}
+}
+@media (prefers-reduced-motion:reduce){.vb-send,.vclose .wapill{animation:none}}
+
 </style>
 </head>
 <body>
@@ -400,7 +537,7 @@ Te asesoramos según tu deporte y tu meta 🎯
 <div class="pf-tiles">
 <div class="gt nw"><img src="reel/cover.jpg" alt=""><div class="ty">REEL</div><div class="pf-job">Atraer</div></div>
 <div class="gt nw"><img src="img/seq/paint.jpg" alt=""><div class="sh"></div><div class="tt">Así nació <em>Kairus</em></div><div class="ty">CARRUSEL</div><div class="pf-job">Confiar</div></div>
-<div class="gt nw"><img src="img/seq/counter.jpg" alt=""><div class="sh"></div><div class="tt">Te armamos tu <em>combo</em></div><div class="ty">HISTORIA</div><div class="pf-job">Vender</div></div>
+<div class="gt nw"><img src="img/seq/counter.jpg" alt=""><div class="sh"></div><div class="tt">Te armamos tu <em>combo</em></div><div class="ty">CARRUSEL</div><div class="pf-job">Vender</div></div>
 </div>
 </div>
 <div>
@@ -421,7 +558,7 @@ Te asesoramos según tu deporte y tu meta 🎯
 <p class="lead">Mismo perfil, otra impresión: tus mejores publicaciones mezcladas con las piezas hechas para ti, con una sola línea visual.</p>
 <div class="cmp">
 <div><h3>Tu perfil hoy<span>Cada pieza con otra fuente y otro estilo</span></h3><div class="shot"><img src="img/k-grid.jpg" alt="Grid actual de Kairus Fit"></div></div>
-<div><h3>Tu perfil con el plan<span>Piezas nuevas junto a tus publicaciones de hoy</span></h3><div class="mgrid"><div class="gt nw"><img src="reel/cover.jpg" alt=""><div class="ty">REEL</div></div><div class="gt ex" style="background-position:100% 0.0%"></div><div class="gt nw"><img src="img/seq/paint.jpg" alt=""><div class="sh"></div><div class="tt">Hace un mes esto era una <em>pared en blanco</em></div><div class="ty">CARRUSEL</div></div><div class="gt ex" style="background-position:0% 66.667%"></div><div class="gt nw"><img src="img/seq/counter.jpg" alt=""><div class="sh"></div><div class="tt">Te armamos tu combo <em>según tu deporte</em></div><div class="ty">HISTORIA</div></div><div class="gt ex" style="background-position:50% 0.0%"></div><div class="gt nw"><img src="img/seq/duo.jpg" alt=""><div class="sh"></div><div class="tb">Gracias, Jardín.<br><em>Ven y conócenos</em></div><div class="ty">CARRUSEL</div></div><div class="gt ex" style="background-position:50% 66.667%"></div><div class="gt nw"><img src="img/seq/wings.jpg" alt=""><div class="sh"></div><div class="tt">¿Tú qué <em>entrenas?</em></div><div class="ty">HISTORIA</div></div><div class="gt ex" style="background-position:0% 0.0%"></div><div class="gt nw"><img src="img/seq/street.jpg" alt=""><div class="sh"></div><div class="tt">Envíos a <em>todo el país</em></div><div class="ty">HISTORIA</div></div><div class="gt ex" style="background-position:0% 33.333%"></div></div><div class="legend2"><i></i>Borde naranja: pieza hecha para ti. Sin borde: tu publicación de hoy.</div></div>
+<div><h3>Tu perfil con el plan<span>Piezas nuevas junto a tus publicaciones de hoy</span></h3><div class="mgrid"><div class="gt nw"><img src="reel/cover.jpg" alt=""><div class="ty">REEL</div></div><div class="gt ex" style="background-position:100% 0.0%"></div><div class="gt nw"><img src="img/seq/paint.jpg" alt=""><div class="sh"></div><div class="tt">Hace un mes esto era una <em>pared en blanco</em></div><div class="ty">CARRUSEL</div></div><div class="gt ex" style="background-position:0% 66.667%"></div><div class="gt nw"><img src="img/seq/counter.jpg" alt=""><div class="sh"></div><div class="tt">Te armamos tu combo <em>según tu deporte</em></div><div class="ty">CARRUSEL</div></div><div class="gt ex" style="background-position:50% 0.0%"></div><div class="gt nw"><img src="img/seq/duo.jpg" alt=""><div class="sh"></div><div class="tb">Gracias, Jardín.<br><em>Ven y conócenos</em></div><div class="ty">CARRUSEL</div></div><div class="gt ex" style="background-position:50% 66.667%"></div><div class="gt nw"><img src="img/seq/wings.jpg" alt=""><div class="sh"></div><div class="tt">¿Whey o <em>vegana?</em></div><div class="ty">REEL</div></div><div class="gt ex" style="background-position:0% 0.0%"></div><div class="gt nw"><img src="img/seq/street.jpg" alt=""><div class="sh"></div><div class="tt">Envíos a <em>todo el país</em></div><div class="ty">REEL</div></div><div class="gt ex" style="background-position:0% 33.333%"></div></div><div class="legend2"><i></i>Borde naranja: pieza hecha para ti. Sin borde: tu publicación de hoy. Las historias no van en la cuadrícula: viven arriba, en el círculo de tu foto y en las destacadas.</div></div>
 </div>
 </div></section>
 
@@ -549,34 +686,29 @@ Gracias a cada uno de los que vinieron. Guarda este post y etiqueta a quien entr
 <div class="eyebrow">Planes</div>
 <h2>Dos formas de trabajar juntos</h2>
 <p class="lead">Esto no es un community manager. Es Arise, el sistema de crecimiento con el que armé esta propuesta. Lo puedes usar tú con el Plan Creador, o lo manejo yo por ti con el Plan Pro. El Plan Creador es una cuota fija, sin comisión: tú lo manejas y tus ventas son tuyas. En el Plan Pro hay una parte fija y una comisión sobre lo que vendes gracias al contenido, porque ahí lo manejo yo: si tú vendes más, yo gano más.</p>
-<div class="plans two-p">
-<div class="pl"><span class="badge" style="background:var(--gold)">Plan Creador · Lo haces tú con Arise</span><h3>Arise Creador, configurado para Kairus</h3><p class="sub">Arise puede hacer lo mismo que en el Plan Pro. La diferencia es quién lo maneja: aquí lo controlas tú y le pides cada pieza.</p>
-<ul><li><b>Cada semana: hasta 4 reels, 2 carruseles e historias todos los días, con el material que me mandes</b></li><li>Auditoría completa con los 10 referentes</li><li>Arise Creador configurado con tu marca, tus referentes y tus funciones: atraer, confiar, vender</li><li>Le pides y te arma: calendario, guiones, reels editados con subtítulos, carruseles, historias, copy, portadas y reporte</li><li>Un lab por semana: tú lo lanzas, Arise te dice qué ganó</li><li>Una sesión semanal conmigo para enseñarte a manejarlo y ajustar</li><li>Arise corre sobre Claude: la licencia de Claude y la voz IA, si la usas, van a tu cuenta</li><li>Es una licencia mensual para una marca: mientras el plan esté activo tienes Arise y los referentes nuevos; si cancelas, el acceso se cierra y todo lo que publicaste sigue siendo tuyo</li></ul>
-<div class="price"><b>$250.000 / mes</b><span>cuota fija, sin comisión</span></div></div>
-<div class="pl main"><span class="badge rec">Recomendado</span><span class="badge">Plan Pro · Yo lo manejo todo</span><h3>Yo manejo Arise y las licencias por ti</h3><p class="sub">El mismo Arise, pero lo manejo yo. Tú no le pides nada: grabas, apruebas y subes lo que te llega listo. Yo pongo el criterio, las horas y las licencias de IA: Claude y voz.</p>
-<ul><li><b>Cada semana: hasta 4 reels, 2 carruseles e historias todos los días, con el material que me mandes</b></li><li>Todo lo del Plan Creador, pedido, revisado y corregido por mí</li><li>Cada pieza pasa por mi criterio antes de llegarte</li><li>Copy, portadas y la hora exacta para subir cada pieza</li><li>Historias con ruta de venta: encuesta, combo, pedido</li><li>Alianzas con gimnasios y creadores del Suroeste</li><li>Seguimiento de mensajes por palabra clave</li><li>Plan de crecimiento mensual con los resultados</li></ul>
-<div class="price"><b>$400.000 / mes + 8%</b><span>de las ventas atribuidas al contenido ese mes</span></div></div>
+<div class="vplans">
+<div class="vcard vcard-cr"><div class="vh vh-cr" aria-hidden="true"><div class="vh-back vh-b1"><img src="img/v/car-1.jpg" alt=""></div><div class="vh-back vh-b2"><img src="img/v/story-2.jpg" alt=""></div><div class="vh-ph"><div class="vh-nt"></div><div class="vh-bar"><i class="vh-av"></i><span class="sk w60"></span></div><div class="vh-msgs"><div class="vb vb-out"><span class="sk w90"></span><span class="sk w55"></span><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 4 5 5L8 21l-5-5zM14 5l5 5"/></svg></em></div><div class="vb vb-in"><img src="img/v/cover-sq.jpg" alt=""><span class="sk w80"></span><em class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 13l4 4L14 7M9 15l2 2L19 7"/></svg></em></div></div><div class="vh-in"><span class="sk w70"></span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/></svg></i></div></div></div><div class="vbody"><span class="vbadge vbadge-g">Plan Creador · Lo haces tú con Arise</span><h3>Arise Creador, configurado para Kairus</h3><p class="vsub">Arise puede hacer lo mismo que en el Plan Pro. La diferencia es quién lo maneja: aquí lo controlas tú y le pides cada pieza.</p><div class="vvol"><div class="vg"><div class="vt vt-r"><img src="img/v/reel-1.jpg" alt="" loading="lazy"><img src="img/v/reel-2.jpg" alt="" loading="lazy"><img src="img/v/reel-3.jpg" alt="" loading="lazy"><img src="img/v/reel-4.jpg" alt="" loading="lazy"></div><span class="vl">4 reels</span></div><div class="vg"><div class="vt vt-c"><img src="img/v/car-1.jpg" alt="" loading="lazy"><img src="img/v/car-2.jpg" alt="" loading="lazy"></div><span class="vl">2 carruseles</span></div><div class="vg vg-s"><div class="vdots"><i><img src="img/v/dot-1.jpg" alt="" loading="lazy"></i><i><img src="img/v/dot-2.jpg" alt="" loading="lazy"></i><i><img src="img/v/dot-3.jpg" alt="" loading="lazy"></i><i><img src="img/v/dot-1.jpg" alt="" loading="lazy"></i><i><img src="img/v/dot-2.jpg" alt="" loading="lazy"></i><i><img src="img/v/dot-3.jpg" alt="" loading="lazy"></i><i><img src="img/v/dot-1.jpg" alt="" loading="lazy"></i></div><span class="vl">historias diarias</span></div></div><div class="vprice"><b class="grad">$250.000 / mes</b><span>cuota fija, sin comisión</span></div><ul class="vlist"><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></i><span><b>Cada semana: hasta 4 reels, 2 carruseles e historias todos los días, con el material que me mandes</b></span></li><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></i><span>Auditoría completa con los 10 referentes</span></li><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/></svg></i><span>Arise Creador configurado con tu marca, tus referentes y tus funciones: atraer, confiar, vender</span></li><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 4 5 5L8 21l-5-5zM14 5l5 5"/></svg></i><span>Le pides y te arma: calendario, guiones, reels editados con subtítulos, carruseles, historias, copy, portadas y reporte</span></li><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.5L4.5 19a2 2 0 0 0 1.7 3h11.6a2 2 0 0 0 1.7-3L14 9.5V2M8.5 2h7"/></svg></i><span>Un lab por semana: tú lo lanzas, Arise te dice qué ganó</span></li><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1M17 3.5a4 4 0 0 1 0 7M22 21v-1a6 6 0 0 0-4-5.6"/></svg></i><span>Una sesión semanal conmigo para enseñarte a manejarlo y ajustar</span></li><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></svg></i><span>Arise corre sobre Claude: la licencia de Claude y la voz IA, si la usas, van a tu cuenta</span></li><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></i><span>Es una licencia mensual para una marca: mientras el plan esté activo tienes Arise y los referentes nuevos; si cancelas, el acceso se cierra y todo lo que publicaste sigue siendo tuyo</span></li></ul></div></div>
+<div class="vcard vcard-pro"><span class="vribbon">Recomendado</span><div class="vh vh-pro" aria-hidden="true"><div class="vh-glow"></div><div class="vd vd-3"><img src="img/v/story-2.jpg" alt=""><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 13l4 4L14 7M9 15l2 2L19 7"/></svg></em></div><div class="vd vd-2"><img src="img/v/car-1.jpg" alt=""><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 13l4 4L14 7M9 15l2 2L19 7"/></svg></em></div><div class="vd vd-1"><img src="img/v/reel-1.jpg" alt=""><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 13l4 4L14 7M9 15l2 2L19 7"/></svg></em></div></div><div class="vbody"><span class="vbadge">Plan Pro · Yo lo manejo todo</span><h3>Yo manejo Arise y las licencias por ti</h3><p class="vsub">El mismo Arise, pero lo manejo yo. Tú no le pides nada: grabas, apruebas y subes lo que te llega listo. Yo pongo el criterio, las horas y las licencias de IA: Claude y voz.</p><div class="vvol"><div class="vg"><div class="vt vt-r"><img src="img/v/reel-1.jpg" alt="" loading="lazy"><img src="img/v/reel-2.jpg" alt="" loading="lazy"><img src="img/v/reel-3.jpg" alt="" loading="lazy"><img src="img/v/reel-4.jpg" alt="" loading="lazy"></div><span class="vl">4 reels</span></div><div class="vg"><div class="vt vt-c"><img src="img/v/car-1.jpg" alt="" loading="lazy"><img src="img/v/car-2.jpg" alt="" loading="lazy"></div><span class="vl">2 carruseles</span></div><div class="vg vg-s"><div class="vdots"><i><img src="img/v/dot-1.jpg" alt="" loading="lazy"></i><i><img src="img/v/dot-2.jpg" alt="" loading="lazy"></i><i><img src="img/v/dot-3.jpg" alt="" loading="lazy"></i><i><img src="img/v/dot-1.jpg" alt="" loading="lazy"></i><i><img src="img/v/dot-2.jpg" alt="" loading="lazy"></i><i><img src="img/v/dot-3.jpg" alt="" loading="lazy"></i><i><img src="img/v/dot-1.jpg" alt="" loading="lazy"></i></div><span class="vl">historias diarias</span></div></div><div class="vprice"><b class="grad">$400.000 / mes + 8%</b><span>de las ventas atribuidas al contenido ese mes</span></div><ul class="vlist"><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></i><span><b>Cada semana: hasta 4 reels, 2 carruseles e historias todos los días, con el material que me mandes</b></span></li><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></i><span>Todo lo del Plan Creador, pedido, revisado y corregido por mí</span></li><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></i><span>Cada pieza pasa por mi criterio antes de llegarte</span></li><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></i><span>Copy, portadas y la hora exacta para subir cada pieza</span></li><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 7 13.5 15.5 8.5 10.5 2 17M16 7h6v6"/></svg></i><span>Historias con ruta de venta: encuesta, combo, pedido</span></li><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></i><span>Alianzas con gimnasios y creadores del Suroeste</span></li><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.2"/></svg></i><span>Seguimiento de mensajes por palabra clave</span></li><li class="vr"><i class="vri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4M4 4h13l-2 4 2 4H4"/></svg></i><span>Plan de crecimiento mensual con los resultados</span></li></ul></div></div>
 </div>
-<div class="rule" style="margin:16px 0 0"><b>Las piezas salen de lo que grabas:</b> cada reel necesita tomas nuevas tuyas. Si una semana no llega material, armo carruseles e historias con lo que ya tienes en tu perfil, y los reels que no se grabaron no se acumulan para la semana siguiente.</div>
-<div class="rule" style="margin:12px 0 0"><b>Cómo se mide la comisión del Plan Pro:</b> solo cuenta lo que se puede rastrear. Palabra clave en WhatsApp (KAIRUS, COMBO), código por campaña y link de seguimiento. Cada mes ves la lista de ventas atribuidas y tú la validas.</div>
-<h3 style="margin-top:44px">Lo que va incluido</h3>
-<div class="offer">
-<div class="of"><span class="ok">✓</span><h3>Montaje incluido</h3><p>Yo dejo Arise listo para Kairus sin costo: tu marca, tus referentes, las plantillas y la primera semana planeada.</p></div>
-<div class="of"><span class="ok">✓</span><h3>Paga 3 meses por adelantado y el 4.º va por mi cuenta</h3><p>Aplica a la parte fija: el cuarto mes no pagas cuota fija. En el Plan Pro la comisión sobre las ventas atribuidas sigue aplicando.</p></div>
-<div class="of"><span class="ok">✓</span><h3>Garantía de entrega</h3><p>Si me mandas el material y en el mes 1 no recibes las piezas y el reporte semanal prometidos, no pagas la cuota fija del mes 2. Garantizo lo que te entrego, nunca las ventas.</p></div>
-<div class="of"><span class="ok">✓</span><h3>El mes 1 es un piloto</h3><p>Sin permanencia. Sigues solo si ves resultados.</p></div>
+<div class="vrules"><div class="vru"><i class="vru-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></i><p><b>Las piezas salen de lo que grabas:</b> cada reel necesita tomas nuevas tuyas. Si una semana no llega material, armo carruseles e historias con lo que ya tienes en tu perfil, y los reels que no se grabaron no se acumulan para la semana siguiente.</p></div><div class="vru"><i class="vru-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></i><p><b>Cómo se mide la comisión del Plan Pro:</b> solo cuenta lo que se puede rastrear. Palabra clave en WhatsApp (KAIRUS, COMBO), código por campaña y link de seguimiento. Cada mes ves la lista de ventas atribuidas y tú la validas.</p></div></div>
+<h3 class="vinc">Lo que va incluido</h3>
+<div class="vgifts">
+<div class="vg-t"><span class="ok">✓</span><i class="vg-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v9H5v-9M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></i><h3>Montaje incluido</h3><p>Yo dejo Arise listo para Kairus sin costo: tu marca, tus referentes, las plantillas y la primera semana planeada.</p></div>
+<div class="vg-t"><span class="ok">✓</span><i class="vg-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg></i><h3>Paga 3 meses por adelantado y el 4.º va por mi cuenta</h3><p>Aplica a la parte fija: el cuarto mes no pagas cuota fija. En el Plan Pro la comisión sobre las ventas atribuidas sigue aplicando.</p></div>
+<div class="vg-t vg-seal"><span class="ok">✓</span><i class="vg-i vg-shield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="currentColor" fill-opacity=".18"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></i><h3>Garantía de entrega</h3><p>Si me mandas el material y en el mes 1 no recibes las piezas y el reporte semanal prometidos, no pagas la cuota fija del mes 2. Garantizo lo que te entrego, nunca las ventas.</p></div>
+<div class="vg-t"><span class="ok">✓</span><i class="vg-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4M4 4h13l-2 4 2 4H4"/></svg></i><h3>El mes 1 es un piloto</h3><p>Sin permanencia. Sigues solo si ves resultados.</p></div>
 </div>
 </div></section>
 
 <section class="cta"><div class="wrap">
 <div class="eyebrow">Las dos opciones</div>
 <h2>Seguir igual, o empezar el lunes</h2>
-<div class="opts">
-<div class="op no"><h3>Seguir igual</h3><ul><li><i>✕</i>Editando hasta la madrugada.</li><li><i>✕</i>Pagando IAs que no entregan.</li><li><i>✕</i>Publicando sin saber qué funciona.</li></ul></div>
-<div class="op go"><h3>Empezar el lunes</h3><ul><li><i>✓</i>10 minutos de grabación.</li><li><i>✓</i>Todo te llega listo para subir.</li><li><i>✓</i>Un reporte cada 48 h.</li></ul></div>
+<div class="vba">
+<div class="vop vop-no"><div class="vcol vcol-no" aria-hidden="true"><img src="img/v/k1.jpg" alt="" loading="lazy"><img src="img/v/k2.jpg" alt="" loading="lazy"><img src="img/v/k3.jpg" alt="" loading="lazy"><img src="img/v/k4.jpg" alt="" loading="lazy"><img src="img/v/k5.jpg" alt="" loading="lazy"><img src="img/v/k6.jpg" alt="" loading="lazy"></div><div class="vop-t"><h3>Seguir igual</h3><ul><li><i>✕</i>Editando hasta la madrugada.</li><li><i>✕</i>Pagando IAs que no entregan.</li><li><i>✕</i>Publicando sin saber qué funciona.</li></ul></div></div>
+<div class="vop vop-go"><div class="vcol vcol-go" aria-hidden="true"><img class="c-reel" src="img/v/reel-1.jpg" alt="" loading="lazy"><img class="c-car" src="img/v/car-1.jpg" alt="" loading="lazy"><img class="c-s1" src="img/v/story-1.jpg" alt="" loading="lazy"><img class="c-s2" src="img/v/story-2.jpg" alt="" loading="lazy"></div><div class="vop-t"><h3>Empezar el lunes</h3><ul><li><i>✓</i>10 minutos de grabación.</li><li><i>✓</i>Todo te llega listo para subir.</li><li><i>✓</i>Un reporte cada 48 h.</li></ul></div></div>
 </div>
-<p class="step">Respóndeme <em>"dale"</em> por WhatsApp y en 48 h tienes tu primera secuencia lista.</p>
-<span class="wapill">Respóndeme "dale" en nuestro chat</span>
+<div class="vclose"><div class="vphone" aria-hidden="true"><div class="vh-nt"></div><div class="vh-bar"><i class="vh-av"></i><span class="sk w60"></span></div><div class="vh-msgs"><div class="vb vb-in"><img src="img/v/car-1.jpg" alt=""><span class="sk w80"></span><em class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 13l4 4L14 7M9 15l2 2L19 7"/></svg></em></div><div class="vb vb-out vb-send"><b>Dale 👍</b><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 13l4 4L14 7M9 15l2 2L19 7"/></svg></em></div></div><div class="vh-in"><span class="sk w70"></span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/></svg></i></div></div><div class="vclose-t"><p class="step">Respóndeme <em>"dale"</em> por WhatsApp y en 48 h tienes tu primera secuencia lista.</p>
+<span class="wapill">Respóndeme "dale" en nuestro chat</span></div></div>
 </div></section>
 
 <footer>Propuesta preparada por Brayan Oviedo</footer>
