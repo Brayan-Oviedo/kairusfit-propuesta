@@ -338,6 +338,35 @@ h1{font-size:clamp(32px,9vw,40px)}
 .gt .tb{font-size:9px}
 }
 
+.pf-wrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:40px;margin-top:32px;align-items:start}
+.pf-phone{width:100%;max-width:340px;margin:0 auto;border-radius:36px;border:8px solid #1b1b1e;background:#000;box-shadow:0 0 0 1px var(--line),0 24px 60px rgba(255,106,0,.2);padding:22px 14px 16px;overflow:hidden}
+.pf-top{display:flex;align-items:center;gap:14px}
+.pf-logo{flex:none;width:64px;height:64px;border-radius:50%;border:2px solid var(--or);overflow:hidden;background:#000}
+.pf-logo img{display:block;width:100%;height:100%;object-fit:cover}
+.pf-id b{display:block;font-size:15px}
+.pf-id span{display:block;font-size:12px;color:var(--mute);line-height:1.35;margin-top:2px}
+.pf-bio{margin-top:12px;font-size:12.5px;line-height:1.45;white-space:pre-line;color:#e4e4e7}
+.pf-link{margin-top:8px;font-size:12px;font-weight:700;color:#7db7ff;line-height:1.35}
+.pf-hl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:14px}
+.pf-hl div{text-align:center;font-size:9px;line-height:1.2;color:var(--mute);min-width:0}
+.pf-hl img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:2px solid var(--or);padding:2px;background:#000;margin-bottom:4px}
+.pf-pin{margin-top:14px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.pf-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;margin-top:6px}
+.pf-tiles .gt{aspect-ratio:3/4}
+.pf-tiles .gt .tt{font-size:11px}
+.pf-tiles .ty{display:none}
+.pf-job{position:absolute;left:5px;bottom:5px;font-size:9px;font-weight:800;background:var(--or);color:#000;padding:2px 7px;border-radius:99px}
+.pf-list{display:grid;gap:10px}
+.pf-row{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.pf-row h3{font-size:15px;margin-bottom:8px}
+.pf-row p{font-size:14px;color:var(--mute);display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;margin-top:6px}
+.pf-row p i{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#71717a;padding-top:2px}
+.pf-row p.w{color:#e4e4e7}
+.pf-row p.w i{color:var(--or)}
+.pf-end{font-size:13px;color:var(--mute);margin-top:4px}
+@media (max-width:860px){.pf-wrap{grid-template-columns:minmax(0,1fr);gap:28px}}
+@media (max-width:520px){.pf-row p{grid-template-columns:minmax(0,1fr);gap:2px}}
+
 </style>
 </head>
 <body>
@@ -432,6 +461,38 @@ Gracias a cada uno de los que vinieron. Guarda este post y etiqueta a quien entr
 <div class="cmp">
 <div><h3>Tu perfil hoy<span>Cada pieza con otra fuente y otro estilo</span></h3><div class="shot"><img src="img/k-grid.jpg" alt="Grid actual de Kairus Fit"></div></div>
 <div><h3>Tu perfil con el plan<span>Piezas nuevas junto a tus publicaciones de hoy</span></h3><div class="mgrid"><div class="gt nw"><img src="reel/cover.jpg" alt=""><div class="ty">REEL</div></div><div class="gt ex" style="background-position:100% 0.0%"></div><div class="gt nw"><img src="img/seq/paint.jpg" alt=""><div class="sh"></div><div class="tt">Hace un mes esto era una <em>pared en blanco</em></div><div class="ty">CARRUSEL</div></div><div class="gt ex" style="background-position:0% 66.667%"></div><div class="gt nw"><img src="img/seq/counter.jpg" alt=""><div class="sh"></div><div class="tt">Te armamos tu combo <em>según tu deporte</em></div><div class="ty">HISTORIA</div></div><div class="gt ex" style="background-position:50% 0.0%"></div><div class="gt nw"><img src="img/seq/duo.jpg" alt=""><div class="sh"></div><div class="tb">Gracias, Jardín.<br><em>Ven y conócenos</em></div><div class="ty">CARRUSEL</div></div><div class="gt ex" style="background-position:50% 66.667%"></div><div class="gt nw"><img src="img/seq/wings.jpg" alt=""><div class="sh"></div><div class="tt">¿Tú qué <em>entrenas?</em></div><div class="ty">HISTORIA</div></div><div class="gt ex" style="background-position:0% 0.0%"></div><div class="gt nw"><img src="img/seq/street.jpg" alt=""><div class="sh"></div><div class="tt">Envíos a <em>todo el país</em></div><div class="ty">HISTORIA</div></div><div class="gt ex" style="background-position:0% 33.333%"></div></div><div class="legend2"><i></i>Borde naranja: pieza hecha para ti. Sin borde: tu publicación de hoy.</div></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="eyebrow">Tu perfil completo</div>
+<h2>Que quien entre sepa en 3 segundos qué vendes y cómo pedir</h2>
+<p class="lead">No es solo el grid. Te dejo listos la bio, el link, las destacadas y los 3 fijados, y tú los pones en la app en 10 minutos.</p>
+<div class="pf-wrap">
+<div class="pf-phone">
+<div class="pf-top"><div class="pf-logo"><img src="img/hl/logo.jpg" alt="Logo de Kairus Fit"></div><div class="pf-id"><b>kairusfit</b><span>Tienda deportiva · Suplementos · Ropa</span></div></div>
+<div class="pf-bio">Suplementos originales + ropa deportiva 🏋🏼
+Te asesoramos según tu deporte y tu meta 🎯
+📍 Suroeste Antioqueño · envíos a todo el país 🚚
+👇 Escríbenos y te armamos tu combo</div>
+<div class="pf-link">🔗 wa.me · mensaje listo: Hola Kairus, quiero armar mi combo</div>
+<div class="pf-hl"><div><img src="img/hl/catalogo.jpg" alt="">Catálogo</div><div><img src="img/hl/combos.jpg" alt="">Combos</div><div><img src="img/hl/como-pedir.jpg" alt="">Cómo pedir</div><div><img src="img/hl/envios.jpg" alt="">Envíos</div><div><img src="img/hl/clientes.jpg" alt="">Clientes</div><div><img src="img/hl/ubicacion.jpg" alt="">Ubicación</div></div>
+<div class="pf-pin">📌 Fijado</div>
+<div class="pf-tiles">
+<div class="gt nw"><img src="reel/cover.jpg" alt=""><div class="ty">REEL</div><div class="pf-job">Atraer</div></div>
+<div class="gt nw"><img src="img/seq/paint.jpg" alt=""><div class="sh"></div><div class="tt">Así nació <em>Kairus</em></div><div class="ty">CARRUSEL</div><div class="pf-job">Confiar</div></div>
+<div class="gt nw"><img src="img/seq/counter.jpg" alt=""><div class="sh"></div><div class="tt">Te armamos tu <em>combo</em></div><div class="ty">HISTORIA</div><div class="pf-job">Vender</div></div>
+</div>
+</div>
+<div>
+<div class="pf-list">
+<div class="pf-row"><h3>Bio</h3><p><i>Hoy</i><span>Habla de ti.</span></p><p class="w"><i>Con el plan</i><span>Dice qué gana el cliente y que envías a todo el país.</span></p></div>
+<div class="pf-row"><h3>Link</h3><p><i>Hoy</i><span>Abre un chat vacío.</span></p><p class="w"><i>Con el plan</i><span>El mensaje ya está escrito.</span></p></div>
+<div class="pf-row"><h3>Destacadas</h3><p><i>Hoy</i><span>Frase del día, Ubicación y Clientes.</span></p><p class="w"><i>Con el plan</i><span>Una ruta de compra: ver, confiar, pedir.</span></p></div>
+<div class="pf-row"><h3>Fijados</h3><p><i>Hoy</i><span>Nada guía.</span></p><p class="w"><i>Con el plan</i><span>Una publicación por trabajo: atraer, confiar, vender.</span></p></div>
+</div>
+<p class="pf-end">Cada cambio se mide igual que un post: lo que el reporte diga a las 2 semanas se queda o se cambia.</p>
+</div>
 </div>
 </div></section>
 
